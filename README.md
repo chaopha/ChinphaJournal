@@ -50,3 +50,5 @@ A lightweight digital notebook, interactive ink canvas, and study/teaching board
 ```bash
 # Build & Publish (Release)
 dotnet publish -c Release -r win-x64 --self-contained false
+```
+* **Đây là sổ tay tôi dựng chủ yếu để phục vụ mục đích cá nhân và tôi không phải coder (Trí tuệ nhân tạo là cộng sự lớn nhất của tôi). Nếu bạn có ý kiến góp ý gì, xin hãy liên hệ tôi (thông tin để trong phần giới thiệu sản phẩm khi bạn mở cài đặt).
