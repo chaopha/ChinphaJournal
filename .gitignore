@@ -1,0 +1,21 @@
+# Thư mục build & đóng gói
+bin/
+obj/
+Release_pdf/
+Release_v1/
+Release_w10.1/
+Release_win10/
+Installer/
+*.exe
+*.dll
+*.pdb
+
+# File cấu hình & dữ liệu cá nhân
+journal_config.json
+*.cjn
+
+# File tạm của IDE
+.vs/
+.vscode/
+*.user
+*.suo
