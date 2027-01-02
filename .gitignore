@@ -4,3 +4,12 @@ PublishLite/
 InstallerOut/
 bin/
 obj/
+Publish_Test/
+publish/
+bin/
+obj/
+*.bak
+*.tmp
+*.log
+*.user
+*.suo
